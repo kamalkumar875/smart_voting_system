@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Voting System – Booth</title>
+    <link rel="stylesheet" href="booth.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Voting Booth</h1>
+
+    <div class="card">
+        <h2>Enter Voter ID</h2>
+        <input type="text" id="voterIdInput" placeholder="Voter ID">
+        <button onclick="checkStatus()">Check Status</button>
+    </div>
+
+    <div class="card hidden" id="votePanel">
+        <h2>Cast Your Vote</h2>
+        <button class="vote-btn" onclick="castVote()">VOTE</button>
+    </div>
+
+    <div class="status" id="statusBox">
+        Status messages will appear here
+    </div>
+</div>
+
+<script src="booth.js"></script>
+</body>
+</html>

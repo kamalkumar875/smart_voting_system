@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Voting System – Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="loginBox" class="card">
+        <h2>Admin Login</h2>
+        <input type="password" id="adminPassword" placeholder="Admin Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="adminPanel" class="hidden">
+        <h1>Admin Control Panel</h1>
+
+        <div class="card">
+            <h2>Register Voter</h2>
+            <input type="text" id="registerVoterId" placeholder="Enter Voter ID">
+            <button onclick="registerVoter()">Register</button>
+        </div>
+
+        <div class="card">
+            <h2>Allow Vote</h2>
+            <input type="text" id="allowVoterId" placeholder="Enter Voter ID">
+            <button onclick="allowVote()">Allow Vote</button>
+        </div>
+
+        <div class="status" id="statusBox"></div>
+    </div>
+
+</div>
+
+</body>
+</html>
